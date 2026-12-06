@@ -1,5 +1,3 @@
-# Heart-shaped-LED-Johnson-counter-project-
-❤️ A DIY heart-shaped LED display using an NE555 timer and CD4017 Johnson counter to create a sequential LED lighting animation. Built with 10 red LEDs without Arduino or microcontrollers.
 # ❤️ Heart-Shaped LED Johnson Counter
 
 A DIY electronics project that creates a heart-shaped LED animation using a 555 Timer IC and CD4017 Johnson Counter.
@@ -8,7 +6,7 @@ The project uses 10 red LEDs arranged in a heart shape to produce a sequential l
 
 ## 📸 Project Preview
 
-![Heart LED Johnson Counter](images/heart-led-project.jpg)
+![Heart LED Johnson Counter]( ![Project preview](./WhatsApp%20Image%202026-12-06%20at%207.39.07%20PM%20%281%29.jpeg))
 
 ## ✨ Features
 
@@ -39,10 +37,12 @@ The project uses 10 red LEDs arranged in a heart shape to produce a sequential l
 ### 1. NE555 Timer
 
 The NE555 timer operates in astable mode and generates continuous clock pulses.
+![Project image](./WhatsApp%20Image%202026-12-06%20at%208.05.15%20PM%20%281%29.jpeg)
 
 ### 2. CD4017 Johnson Counter
 
 The CD4017 receives clock pulses from the NE555 timer. With every pulse, its active output advances to the next output.
+![Project image](./WhatsApp%20Image%202026-12-06%20at%208.05.15%20PM.jpeg)
 
 ### 3. LED Animation
 
@@ -61,6 +61,7 @@ The counter outputs control the 10 red LEDs arranged in a heart shape, producing
 5. Arrange the 10 LEDs in a heart shape.
 6. Connect the power supply after checking all connections.
 7. Observe the sequential LED animation.
+   ![Project preview](![Project image](./WhatsApp%20Image%202026-12-06%20at%207.39.07%20PM.jpeg))
 
 ## 🎯 Project Objectives
 
@@ -69,6 +70,7 @@ The counter outputs control the 10 red LEDs arranged in a heart shape, producing
 - Understand sequential logic circuits.
 - Learn LED sequencing techniques.
 - Develop practical breadboard circuit-building skills.
+  ![Project](./WhatsApp%20Image%202026-12-06%20at%207.37.27%20PM.jpeg)
 
 ## 🚀 Future Improvements
 
@@ -88,21 +90,6 @@ The counter outputs control the 10 red LEDs arranged in a heart shape, producing
 - Sequential Logic
 - LED Sequencing
 - Breadboard Prototyping
+  
+## Working Video
 
-## ❤️ Project Information
-
-**Project Name:** Heart-Shaped LED Johnson Counter
-
-**Category:** Electronics / Digital Electronics
-
-**Project Status:** Breadboard Prototype
-
-**Main Components:** NE555 Timer and CD4017 Counter
-
-**Programming Required:** No
-
----
-
-⭐ If you find this project interesting, consider giving this repository a star!
-
-**Built with creativity and electronics. ❤️**
