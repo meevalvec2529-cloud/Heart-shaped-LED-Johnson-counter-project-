@@ -92,4 +92,5 @@ The counter outputs control the 10 red LEDs arranged in a heart shape, producing
 - Breadboard Prototyping
   
 ## Working Video
+[▶️ Watch Video 1 on Google Drive](https://drive.google.com/file/d/1dgb0KatNFdsUzFCHM7-hwDG05dr6lw4O/view?usp=drivesdk)
 
